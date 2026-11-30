@@ -810,3 +810,74 @@
     display: block;
     background: var(--clr-bg-alt);
 }
+
+/* Vídeo do YouTube (miniatura + play; carrega o player só ao clicar) */
+.guia-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: #000;
+    cursor: pointer;
+    display: block;
+}
+
+.guia-video-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 68px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 4px;
+    border-radius: 14px;
+    background: #ff0033;
+    color: #fff;
+    font-size: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s ease;
+}
+
+.guia-video:hover .guia-video-play,
+.guia-video:focus-visible .guia-video-play {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* Marcos da conclusão: miniatura + botão para o portfólio de cada ano */
+.guia-marco {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.guia-marco-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 16px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: var(--border-glass);
+    background: var(--clr-bg-alt);
+}
+
+.guia-marco-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+.guia-marco-logo img {
+    object-fit: contain;
+    padding: 12px;
+}
+
+.guia-marco .guia-topicos {
+    margin-bottom: 20px;
+}
