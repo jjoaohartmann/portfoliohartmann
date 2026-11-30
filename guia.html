@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guia de apresentação do portfólio de João Hartmann — roteiro de 10 minutos pelos principais trabalhos do Ensino Médio integrado ao Técnico.">
+    <meta name="description"
+        content="Guia de apresentação do portfólio de João Hartmann — roteiro de 10 minutos pelos principais trabalhos do Ensino Médio integrado ao Técnico.">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/footer.css">
@@ -14,7 +15,8 @@
     <link rel="icon" type="image/png" href="imagem/logoSite.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
     <title>Guia de Apresentação — João Hartmann</title>
 </head>
 
@@ -23,7 +25,9 @@
     <div class="loading-screen" id="loading-screen">
         <img src="imagem/logoSite.png" alt="Logo" class="loading-logo">
         <span class="loading-nome">João Hartmann</span>
-        <div class="loading-track"><div class="loading-fill"></div></div>
+        <div class="loading-track">
+            <div class="loading-fill"></div>
+        </div>
     </div>
 
     <header class="nav-bar">
@@ -31,7 +35,8 @@
             <li><a href="index.html">Início</a></li>
             <li><a href="certificados.html">Certificados</a></li>
             <li class="menu-dropdown">
-                <a href="#" class="dropbtn" onclick="toggleMenu(event)">Áreas do Conhecimento <span class="seta">▼</span></a>
+                <a href="#" class="dropbtn" onclick="toggleMenu(event)">Áreas do Conhecimento <span
+                        class="seta">▼</span></a>
                 <div class="dropdown-conteudo" id="meuDropdown">
                     <a href="Tecnico.html">Técnico</a>
                     <a href="Ensino-medio.html">Ensino Médio</a>
@@ -51,7 +56,8 @@
             <li><strong>5</strong><span>áreas</span></li>
             <li><strong>10</strong><span>trabalhos</span></li>
         </ul>
-        <p class="guia-atalhos"><kbd>←</kbd><kbd>→</kbd> trocar de seção &nbsp;·&nbsp; <kbd>T</kbd> iniciar / pausar o cronômetro</p>
+        <p class="guia-atalhos"><kbd>←</kbd><kbd>→</kbd> trocar de seção &nbsp;·&nbsp; <kbd>T</kbd> iniciar / pausar o
+            cronômetro</p>
     </section>
 
     <!-- NAVEGAÇÃO RÁPIDA + CRONÔMETRO
@@ -59,25 +65,37 @@
          1 min (sobre) + 5 x 1:40 (áreas) + 0:40 (conclusão) = 10 min. -->
     <nav class="guia-nav" aria-label="Navegação rápida do guia">
         <ol class="guia-nav-lista">
-                    <li><a href="#sobre" data-tempo="60" title="Tempo sugerido: 1:00 min"><span class="guia-nav-num">1</span>Sobre mim</a></li>
-                    <li><a href="#linguagens" data-tempo="100" title="Tempo sugerido: 1:40 min"><span class="guia-nav-num">2</span>Linguagens</a></li>
-                    <li><a href="#humanas" data-tempo="100" title="Tempo sugerido: 1:40 min"><span class="guia-nav-num">3</span>Humanas</a></li>
-                    <li><a href="#matematica" data-tempo="100" title="Tempo sugerido: 1:40 min"><span class="guia-nav-num">4</span>Matemática</a></li>
-                    <li><a href="#natureza" data-tempo="100" title="Tempo sugerido: 1:40 min"><span class="guia-nav-num">5</span>Natureza</a></li>
-                    <li><a href="#tecnica" data-tempo="100" title="Tempo sugerido: 1:40 min"><span class="guia-nav-num">6</span>Técnica</a></li>
-                    <li><a href="#conclusao" data-tempo="40" title="Tempo sugerido: 0:40 min"><span class="guia-nav-num">7</span>Conclusão</a></li>
+            <li><a href="#sobre" data-tempo="60" title="Tempo sugerido: 1:00 min"><span
+                        class="guia-nav-num">1</span>Sobre mim</a></li>
+            <li><a href="#linguagens" data-tempo="100" title="Tempo sugerido: 1:40 min"><span
+                        class="guia-nav-num">2</span>Linguagens</a></li>
+            <li><a href="#humanas" data-tempo="100" title="Tempo sugerido: 1:40 min"><span
+                        class="guia-nav-num">3</span>Humanas</a></li>
+            <li><a href="#matematica" data-tempo="100" title="Tempo sugerido: 1:40 min"><span
+                        class="guia-nav-num">4</span>Matemática</a></li>
+            <li><a href="#natureza" data-tempo="100" title="Tempo sugerido: 1:40 min"><span
+                        class="guia-nav-num">5</span>Natureza</a></li>
+            <li><a href="#tecnica" data-tempo="100" title="Tempo sugerido: 1:40 min"><span
+                        class="guia-nav-num">6</span>Técnica</a></li>
+            <li><a href="#conclusao" data-tempo="40" title="Tempo sugerido: 0:40 min"><span
+                        class="guia-nav-num">7</span>Conclusão</a></li>
         </ol>
         <div class="guia-timer" role="group" aria-label="Cronômetro da apresentação">
             <div class="guia-timer-leitura">
-                <span class="guia-timer-tempo"><span id="guiaTempo">00:00</span> <small id="guiaTotal">/ 10:00</small></span>
+                <span class="guia-timer-tempo"><span id="guiaTempo">00:00</span> <small id="guiaTotal">/
+                        10:00</small></span>
                 <span class="guia-timer-status" id="guiaStatus">Pronto para começar</span>
             </div>
             <div class="guia-timer-acoes">
-                <button type="button" class="guia-timer-btn principal" id="guiaPlay" aria-label="Iniciar cronômetro" title="Iniciar (T)">▶</button>
-                <button type="button" class="guia-timer-btn" id="guiaReset" aria-label="Zerar cronômetro" title="Zerar">↺</button>
+                <button type="button" class="guia-timer-btn principal" id="guiaPlay" aria-label="Iniciar cronômetro"
+                    title="Iniciar (T)">▶</button>
+                <button type="button" class="guia-timer-btn" id="guiaReset" aria-label="Zerar cronômetro"
+                    title="Zerar">↺</button>
             </div>
         </div>
-        <div class="guia-progresso" aria-hidden="true"><div class="guia-progresso-fill" id="guiaFill"></div></div>
+        <div class="guia-progresso" aria-hidden="true">
+            <div class="guia-progresso-fill" id="guiaFill"></div>
+        </div>
     </nav>
 
     <main class="guia-main">
@@ -97,7 +115,8 @@
                         <!-- EDITE: nome oficial do curso técnico -->
                         <p class="guia-curso">Ensino Médio integrado ao Técnico em Informática · SESI SENAI</p>
                         <!-- EDITE: resumo de 1 ou 2 frases para a fala de abertura -->
-                        <p class="guia-lead">Estudante com curiosidade por tecnologia que começou como Jovem Aprendiz e aprendeu, na prática, o valor do trabalho em equipe e da proatividade.</p>
+                        <p class="guia-lead">Estudante com curiosidade por tecnologia que começou como Jovem Aprendiz e
+                            aprendeu, na prática, o valor do trabalho em equipe e da proatividade.</p>
                         <div class="guia-pontos">
                             <div class="guia-ponto">
                                 <h4>Trajetória</h4>
@@ -137,41 +156,54 @@
                     </div>
                 </div>
                 <div class="guia-grid">
-                <!-- EDITE: trabalho 01 de 10 (Linguagens) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <img src="https://drive.google.com/thumbnail?id=1I10J0XjWkxB7j0_fZi0eIey5U30nWM-l&sz=w1000" data-fallback="imagem/guia/linguagens-1.jpg" alt="Prévia do trabalho: Propaganda antes dos anos 2000" loading="lazy"
-                            onerror="this.onerror=null;this.src='imagem/guia/linguagens-1.jpg'">
-                        <span class="guia-ano">1ª série</span>
-                        <span class="guia-card-idx">01 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Propaganda antes dos anos 2000</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Analisar como a propaganda se comunicava com o público antes dos anos 2000.</li>
-                            <li><strong>Minha entrega:</strong> material sobre a linguagem e as estratégias dos anúncios da época.</li>
-                            <li><strong>Aprendizado:</strong> leitura crítica da linguagem publicitária e de seu contexto histórico.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://drive.google.com/file/d/1I10J0XjWkxB7j0_fZi0eIey5U30nWM-l/view?usp=sharing" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
-                <!-- EDITE: trabalho 02 de 10 (Linguagens) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <iframe src="https://www.canva.com/design/DAGUSwP2Wb4/_2hiisl1lSoAYE5XviYYcw/view?embed" title="Prévia do trabalho: Jogo Classicismo" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
-                        <span class="guia-ano">1ª série</span>
-                        <span class="guia-card-idx">02 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Jogo Classicismo</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Estudar o Classicismo de um jeito lúdico, transformando o conteúdo em jogo.</li>
-                            <li><strong>Minha entrega:</strong> jogo criado no Canva sobre o movimento literário.</li>
-                            <li><strong>Aprendizado:</strong> características e contexto do Classicismo, fixados de forma interativa.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://canva.link/0ezrw2vogp0kmkb" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
+                    <!-- EDITE: trabalho 01 de 10 (Linguagens) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <img src="https://drive.google.com/thumbnail?id=1I10J0XjWkxB7j0_fZi0eIey5U30nWM-l&sz=w1000"
+                                data-fallback="imagem/guia/linguagens-1.jpg"
+                                alt="Prévia do trabalho: Propaganda antes dos anos 2000" loading="lazy"
+                                onerror="this.onerror=null;this.src='imagem/guia/linguagens-1.jpg'">
+                            <span class="guia-ano">1ª série</span>
+                            <span class="guia-card-idx">01 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Propaganda antes dos anos 2000</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Analisar como a propaganda se comunicava com o público
+                                    antes dos anos 2000.</li>
+                                <li><strong>Minha entrega:</strong> material sobre a linguagem e as estratégias dos
+                                    anúncios da época.</li>
+                                <li><strong>Aprendizado:</strong> leitura crítica da linguagem publicitária e de seu
+                                    contexto histórico.</li>
+                            </ul>
+                            <a class="guia-btn"
+                                href="https://drive.google.com/file/d/1I10J0XjWkxB7j0_fZi0eIey5U30nWM-l/view?usp=sharing"
+                                target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <!-- EDITE: trabalho 02 de 10 (Linguagens) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <iframe src="https://www.canva.com/design/DAGUSwP2Wb4/_2hiisl1lSoAYE5XviYYcw/view?embed"
+                                title="Prévia do trabalho: Jogo Classicismo" loading="lazy" allowfullscreen
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <span class="guia-ano">1ª série</span>
+                            <span class="guia-card-idx">02 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Jogo Classicismo</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Estudar o Classicismo de um jeito lúdico, transformando o
+                                    conteúdo em jogo.</li>
+                                <li><strong>Minha entrega:</strong> jogo criado no Canva sobre o movimento literário.
+                                </li>
+                                <li><strong>Aprendizado:</strong> características e contexto do Classicismo, fixados de
+                                    forma interativa.</li>
+                            </ul>
+                            <a class="guia-btn" href="https://canva.link/0ezrw2vogp0kmkb" target="_blank"
+                                rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -191,41 +223,51 @@
                     </div>
                 </div>
                 <div class="guia-grid">
-                <!-- EDITE: trabalho 03 de 10 (Ciências Humanas) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <img src="imagem/guia/humanas-walkingtour.png" alt="Prévia do trabalho: WalkingTour — Projeto Patrimônio" loading="lazy"
-                            onerror="this.onerror=null;this.src='imagem/guia/placeholder.svg'">
-                        <span class="guia-ano">1ª série</span>
-                        <span class="guia-card-idx">03 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>WalkingTour — Projeto Patrimônio</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Valorizar o patrimônio histórico e cultural por meio de um roteiro de caminhada.</li>
-                            <li><strong>Minha entrega:</strong> site do Projeto Patrimônio com o walking tour.</li>
-                            <li><strong>Aprendizado:</strong> pesquisa histórica e produção de conteúdo digital.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://sites.google.com/estudante.sesisenai.org.br/projetopatrimonio2024/p%C3%A1gina-inicial" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
-                <!-- EDITE: trabalho 04 de 10 (Ciências Humanas) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <iframe src="https://www.canva.com/design/DAHb7IlYflQ/mWmBB7l3TSy-ye560goiUw/view?embed" title="Prévia do trabalho: República Liberal: Brasília" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
-                        <span class="guia-ano">3ª série</span>
-                        <span class="guia-card-idx">04 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>República Liberal: Brasília</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Compreender o período da República Liberal e a construção de Brasília.</li>
-                            <li><strong>Minha entrega:</strong> apresentação no Canva sobre o tema.</li>
-                            <li><strong>Aprendizado:</strong> relação entre contexto político e planejamento urbano.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://canva.link/segfo2p3se3tgcn" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
+                    <!-- EDITE: trabalho 03 de 10 (Ciências Humanas) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <img src="imagem/guia/humanas-walkingtour.png"
+                                alt="Prévia do trabalho: WalkingTour — Projeto Patrimônio" loading="lazy"
+                                onerror="this.onerror=null;this.src='imagem/guia/placeholder.svg'">
+                            <span class="guia-ano">1ª série</span>
+                            <span class="guia-card-idx">03 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>WalkingTour — Projeto Patrimônio</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Valorizar o patrimônio histórico e cultural por meio de
+                                    um roteiro de caminhada.</li>
+                                <li><strong>Minha entrega:</strong> site do Projeto Patrimônio com o walking tour.</li>
+                                <li><strong>Aprendizado:</strong> pesquisa histórica e produção de conteúdo digital.
+                                </li>
+                            </ul>
+                            <a class="guia-btn"
+                                href="https://sites.google.com/estudante.sesisenai.org.br/projetopatrimonio2024/p%C3%A1gina-inicial"
+                                target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <!-- EDITE: trabalho 04 de 10 (Ciências Humanas) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <iframe src="https://www.canva.com/design/DAHb7IlYflQ/mWmBB7l3TSy-ye560goiUw/view?embed"
+                                title="Prévia do trabalho: República Liberal: Brasília" loading="lazy" allowfullscreen
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <span class="guia-ano">3ª série</span>
+                            <span class="guia-card-idx">04 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>República Liberal: Brasília</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Compreender o período da República Liberal e a construção
+                                    de Brasília.</li>
+                                <li><strong>Minha entrega:</strong> apresentação no Canva sobre o tema.</li>
+                                <li><strong>Aprendizado:</strong> relação entre contexto político e planejamento urbano.
+                                </li>
+                            </ul>
+                            <a class="guia-btn" href="https://canva.link/segfo2p3se3tgcn" target="_blank"
+                                rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -245,42 +287,53 @@
                     </div>
                 </div>
                 <div class="guia-grid">
-                <!-- EDITE: trabalho 05 de 10 (Matemática) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <img src="https://drive.google.com/thumbnail?id=1q3q5xkYptYOM7c3ZpdOSWkAUJOPB3HjG&sz=w1000" data-fallback="imagem/guia/matematica-1.jpg" alt="Prévia do trabalho: Entrevista de Matemática" loading="lazy"
-                            onerror="this.onerror=null;this.src='imagem/guia/matematica-1.jpg'">
-                        <span class="guia-ano">2ª série</span>
-                        <span class="guia-card-idx">05 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Entrevista de Matemática</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Levar a matemática para além da sala de aula por meio de uma entrevista.</li>
-                            <li><strong>Minha entrega:</strong> entrevista em vídeo sobre matemática.</li>
-                            <li><strong>Aprendizado:</strong> relacionar conceitos a situações reais e comunicá-los com clareza.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://drive.google.com/file/d/1q3q5xkYptYOM7c3ZpdOSWkAUJOPB3HjG/view?usp=sharing" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
-                <!-- EDITE: trabalho 06 de 10 (Matemática) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <img src="https://drive.google.com/thumbnail?id=1nRXCjlKrHXAUAMEEKvRlWhCXlkkuIPw1&sz=w1000" data-fallback="imagem/guia/matematica-2.jpg" alt="Prévia do trabalho: Vídeos sobre os conjuntos da matemática" loading="lazy"
-                            onerror="this.onerror=null;this.src='imagem/guia/matematica-2.jpg'">
-                        <span class="guia-ano">1ª série</span>
-                        <span class="guia-card-idx">06 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Vídeos sobre os conjuntos da matemática</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Explicar os conjuntos da matemática de forma clara e visual.</li>
-                            <li><strong>Minha entrega:</strong> vídeos explicativos sobre os conjuntos.</li>
-                            <li><strong>Aprendizado:</strong> conjuntos numéricos e as relações entre eles.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://drive.google.com/file/d/1nRXCjlKrHXAUAMEEKvRlWhCXlkkuIPw1/view?usp=sharing" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
+                    <!-- EDITE: trabalho 05 de 10 (Matemática) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <img src="https://drive.google.com/thumbnail?id=1q3q5xkYptYOM7c3ZpdOSWkAUJOPB3HjG&sz=w1000"
+                                data-fallback="imagem/guia/matematica-1.jpg"
+                                alt="Prévia do trabalho: Entrevista de Matemática" loading="lazy"
+                                onerror="this.onerror=null;this.src='imagem/guia/matematica-1.jpg'">
+                            <span class="guia-ano">2ª série</span>
+                            <span class="guia-card-idx">05 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Entrevista de Matemática</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Levar a matemática para além da sala de aula por meio de
+                                    uma entrevista.</li>
+                                <li><strong>Minha entrega:</strong> entrevista em vídeo sobre matemática.</li>
+                                <li><strong>Aprendizado:</strong> relacionar conceitos a situações reais e comunicá-los
+                                    com clareza.</li>
+                            </ul>
+                            <a class="guia-btn"
+                                href="https://drive.google.com/file/d/1q3q5xkYptYOM7c3ZpdOSWkAUJOPB3HjG/view?usp=sharing"
+                                target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <!-- EDITE: trabalho 06 de 10 (Matemática) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <img src="https://drive.google.com/thumbnail?id=1nRXCjlKrHXAUAMEEKvRlWhCXlkkuIPw1&sz=w1000"
+                                data-fallback="imagem/guia/matematica-2.jpg"
+                                alt="Prévia do trabalho: Vídeos sobre os conjuntos da matemática" loading="lazy"
+                                onerror="this.onerror=null;this.src='imagem/guia/matematica-2.jpg'">
+                            <span class="guia-ano">1ª série</span>
+                            <span class="guia-card-idx">06 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Vídeos sobre os conjuntos da matemática</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Explicar os conjuntos da matemática de forma clara e
+                                    visual.</li>
+                                <li><strong>Minha entrega:</strong> vídeos explicativos sobre os conjuntos.</li>
+                                <li><strong>Aprendizado:</strong> conjuntos numéricos e as relações entre eles.</li>
+                            </ul>
+                            <a class="guia-btn"
+                                href="https://drive.google.com/file/d/1nRXCjlKrHXAUAMEEKvRlWhCXlkkuIPw1/view?usp=sharing"
+                                target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -300,49 +353,61 @@
                     </div>
                 </div>
                 <div class="guia-grid">
-                <!-- EDITE: trabalho 07 de 10 (Ciências da Natureza) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <img src="https://drive.google.com/thumbnail?id=1HUUoIVyl8AiFd6s45RNqaYVSRSgJYDgN&sz=w1000" data-fallback="imagem/guia/natureza-1.jpg" alt="Prévia do trabalho: Campanha Consciente" loading="lazy"
-                            onerror="this.onerror=null;this.src='imagem/guia/natureza-1.jpg'">
-                        <span class="guia-ano">2ª série</span>
-                        <span class="guia-card-idx">07 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Campanha Consciente</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Conscientizar o público por meio de uma campanha construída a partir de conceitos de Ciências da Natureza.</li>
-                            <li><strong>Minha entrega:</strong> material da campanha de conscientização.</li>
-                            <li><strong>Aprendizado:</strong> usar o conhecimento científico para comunicar e engajar a comunidade.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://drive.google.com/file/d/1HUUoIVyl8AiFd6s45RNqaYVSRSgJYDgN/view?usp=sharing" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
-                <!-- trabalho 08 de 10 (Ciências da Natureza) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-<<<<<<< HEAD
-                        <button type="button" class="guia-video" data-youtube="yofXQI9ZTck" aria-label="Reproduzir vídeo: Terras Raras — Reportagem">
-                            <img src="https://img.youtube.com/vi/yofXQI9ZTck/hqdefault.jpg" alt="Prévia do trabalho: Terras Raras — Reportagem" loading="lazy"
-                                onerror="this.onerror=null;this.src='imagem/guia/placeholder.svg'">
-                            <span class="guia-video-play" aria-hidden="true">▶</span>
-                        </button>
-=======
-                        <iframe src="https://www.youtube.com/embed/yofXQI9ZTck" title="Prévia do trabalho: Terras Raras — Reportagem" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
->>>>>>> f91a884eb7cccaf6d16c713d95ea75b98b80089c
-                        <span class="guia-ano">2ª série</span>
-                        <span class="guia-card-idx">08 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Terras Raras — Reportagem</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Explicar o que são as terras raras e por que elas são importantes, em formato de reportagem.</li>
-                            <li><strong>Minha entrega:</strong> vídeo em formato de reportagem sobre as terras raras.</li>
-                            <li><strong>Aprendizado:</strong> transformar um tema científico em comunicação clara para o público.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://youtu.be/yofXQI9ZTck" target="_blank" rel="noopener">Assistir ao vídeo <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
+                    <!-- EDITE: trabalho 07 de 10 (Ciências da Natureza) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <img src="https://drive.google.com/thumbnail?id=1HUUoIVyl8AiFd6s45RNqaYVSRSgJYDgN&sz=w1000"
+                                data-fallback="imagem/guia/natureza-1.jpg" alt="Prévia do trabalho: Campanha Consciente"
+                                loading="lazy" onerror="this.onerror=null;this.src='imagem/guia/natureza-1.jpg'">
+                            <span class="guia-ano">2ª série</span>
+                            <span class="guia-card-idx">07 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Campanha Consciente</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Conscientizar o público por meio de uma campanha
+                                    construída a partir de conceitos de Ciências da Natureza.</li>
+                                <li><strong>Minha entrega:</strong> material da campanha de conscientização.</li>
+                                <li><strong>Aprendizado:</strong> usar o conhecimento científico para comunicar e
+                                    engajar a comunidade.</li>
+                            </ul>
+                            <a class="guia-btn"
+                                href="https://drive.google.com/file/d/1HUUoIVyl8AiFd6s45RNqaYVSRSgJYDgN/view?usp=sharing"
+                                target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <!-- trabalho 08 de 10 (Ciências da Natureza) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <<<<<<< HEAD <button type="button" class="guia-video" data-youtube="yofXQI9ZTck"
+                                aria-label="Reproduzir vídeo: Terras Raras — Reportagem">
+                                <img src="https://img.youtube.com/vi/yofXQI9ZTck/hqdefault.jpg"
+                                    alt="Prévia do trabalho: Terras Raras — Reportagem" loading="lazy"
+                                    onerror="this.onerror=null;this.src='imagem/guia/placeholder.svg'">
+                                <span class="guia-video-play" aria-hidden="true">▶</span>
+                                </button>
+                                =======
+                                <iframe src="https://www.youtube.com/embed/yofXQI9ZTck"
+                                    title="Prévia do trabalho: Terras Raras — Reportagem" loading="lazy" allowfullscreen
+                                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                                >>>>>>> f91a884eb7cccaf6d16c713d95ea75b98b80089c
+                                <span class="guia-ano">2ª série</span>
+                                <span class="guia-card-idx">08 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Terras Raras — Reportagem</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Explicar o que são as terras raras e por que elas são
+                                    importantes, em formato de reportagem.</li>
+                                <li><strong>Minha entrega:</strong> vídeo em formato de reportagem sobre as terras
+                                    raras.</li>
+                                <li><strong>Aprendizado:</strong> transformar um tema científico em comunicação clara
+                                    para o público.</li>
+                            </ul>
+                            <a class="guia-btn" href="https://youtu.be/yofXQI9ZTck" target="_blank"
+                                rel="noopener">Assistir ao vídeo <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -362,41 +427,52 @@
                     </div>
                 </div>
                 <div class="guia-grid">
-                <!-- trabalho 09 de 10 (Área Técnica) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <iframe src="https://joao-hartmann-receita.netlify.app/" title="Prévia do trabalho: Site de Receita" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
-                        <span class="guia-ano">1ª série</span>
-                        <span class="guia-card-idx">09 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Site de Receita</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Criar o primeiro site do curso técnico, colocando em prática os fundamentos do desenvolvimento web.</li>
-                            <li><strong>Minha entrega:</strong> site de receita publicado na internet.</li>
-                            <li><strong>Aprendizado:</strong> estrutura de uma página web e os primeiros passos como desenvolvedor.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://joao-hartmann-receita.netlify.app/" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
-                <!-- trabalho 10 de 10 (Área Técnica) -->
-                <article class="guia-card">
-                    <div class="guia-card-img">
-                        <img src="https://drive.google.com/thumbnail?id=1vrAXDwuK-9FkiXGZX-zOs9V1vQW4728l&sz=w1000" data-fallback="imagem/guia/placeholder.svg" alt="Prévia do trabalho: Hackathon Tech SC" loading="lazy"
-                            onerror="this.onerror=null;this.src='imagem/guia/placeholder.svg'">
-                        <span class="guia-ano">3ª série</span>
-                        <span class="guia-card-idx">10 / 10</span>
-                    </div>
-                    <div class="guia-card-corpo">
-                        <h3>Hackathon Tech SC</h3>
-                        <ul class="guia-topicos">
-                            <li><strong>Objetivo:</strong> Resolver o desafio proposto pelo programa Tech SC, da NSC TV: captar patrocínio e atrair mais jovens para o programa.</li>
-                            <li><strong>Minha entrega:</strong> solução desenvolvida em grupo, que foi a vencedora na escola de Florianópolis.</li>
-                            <li><strong>Aprendizado:</strong> trabalho em equipe, criatividade e comunicação para apresentar uma ideia sob pressão.</li>
-                        </ul>
-                        <a class="guia-btn" href="https://drive.google.com/file/d/1vrAXDwuK-9FkiXGZX-zOs9V1vQW4728l/view?usp=sharing" target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
+                    <!-- trabalho 09 de 10 (Área Técnica) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <iframe src="https://joao-hartmann-receita.netlify.app/"
+                                title="Prévia do trabalho: Site de Receita" loading="lazy" allowfullscreen
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <span class="guia-ano">1ª série</span>
+                            <span class="guia-card-idx">09 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Site de Receita</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Criar o primeiro site do curso técnico, colocando em
+                                    prática os fundamentos do desenvolvimento web.</li>
+                                <li><strong>Minha entrega:</strong> site de receita publicado na internet.</li>
+                                <li><strong>Aprendizado:</strong> estrutura de uma página web e os primeiros passos como
+                                    desenvolvedor.</li>
+                            </ul>
+                            <a class="guia-btn" href="https://joao-hartmann-receita.netlify.app/" target="_blank"
+                                rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <!-- trabalho 10 de 10 (Área Técnica) -->
+                    <article class="guia-card">
+                        <div class="guia-card-img">
+                            <img src="https://drive.google.com/thumbnail?id=1vrAXDwuK-9FkiXGZX-zOs9V1vQW4728l&sz=w1000"
+                                data-fallback="imagem/guia/placeholder.svg" alt="Prévia do trabalho: Hackathon Tech SC"
+                                loading="lazy" onerror="this.onerror=null;this.src='imagem/guia/placeholder.svg'">
+                            <span class="guia-ano">3ª série</span>
+                            <span class="guia-card-idx">10 / 10</span>
+                        </div>
+                        <div class="guia-card-corpo">
+                            <h3>Hackathon Tech SC</h3>
+                            <ul class="guia-topicos">
+                                <li><strong>Objetivo:</strong> Resolver o desafio proposto pelo programa Tech SC, da NSC
+                                    TV: captar patrocínio e atrair mais jovens para o programa.</li>
+                                <li><strong>Minha entrega:</strong> solução desenvolvida em grupo, que foi a vencedora
+                                    na escola de Florianópolis.</li>
+                                <li><strong>Aprendizado:</strong> trabalho em equipe, criatividade e comunicação para
+                                    apresentar uma ideia sob pressão.</li>
+                            </ul>
+                            <a class="guia-btn"
+                                href="https://drive.google.com/file/d/1vrAXDwuK-9FkiXGZX-zOs9V1vQW4728l/view?usp=sharing"
+                                target="_blank" rel="noopener">Abrir trabalho <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -416,7 +492,8 @@
                 </div>
 
                 <!-- EDITE: frase de abertura da conclusão -->
-                <p class="guia-intro">Em uma frase: o que mudou entre o meu primeiro dia e hoje, e o que eu levo dessa jornada.</p>
+                <p class="guia-intro">Em uma frase: o que mudou entre o meu primeiro dia e hoje, e o que eu levo dessa
+                    jornada.</p>
 
                 <div class="guia-linha-tempo">
                     <!-- EDITE: um marco por ano (o primeiro tópico já cita o portfólio de cada ano) -->
@@ -460,7 +537,11 @@
                 <div class="guia-final">
                     <!-- EDITE: mensagem final -->
                     <h3>Obrigado pela atenção!</h3>
-                    <p>Uma mensagem curta de encerramento: agradecimentos e o que vem a seguir. Fico à disposição para perguntas.</p>
+                    <p>Foram três anos de muito aprendizado, e este portfólio mostra um pouco dessa caminhada: dos
+                        primeiros sites, no 1º ano, até o hackathon que ganhamos no 3º. Levo daqui o trabalho em equipe,
+                        a autonomia e a vontade de continuar aprendendo, e vou carregar tudo isso para os próximos
+                        passos. Agradeço aos professores, aos colegas e à minha família por fazerem parte dessa jornada.
+                        Fico à disposição para perguntas!</p>
                 </div>
             </div>
         </section>
