@@ -847,6 +847,7 @@
 .guia-video:focus-visible .guia-video-play {
     transform: translate(-50%, -50%) scale(1.1);
 }
+<<<<<<< HEAD
 
 /* Marcos da conclusão: miniatura + botão para o portfólio de cada ano */
 .guia-marco {
@@ -881,3 +882,5 @@
 .guia-marco .guia-topicos {
     margin-bottom: 20px;
 }
+=======
+>>>>>>> 6ba3da9005f5ee6c868eb97bdd32f0e7768e5d68
