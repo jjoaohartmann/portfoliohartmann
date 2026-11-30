@@ -263,3 +263,25 @@ document.addEventListener('DOMContentLoaded', function () {
     atualizarAtivo();
     atualizarTimer();
 });
+
+/* =========================================
+   VÍDEO DO YOUTUBE — carrega o player só ao clicar.
+   Se a página estiver aberta como arquivo (file://), o YouTube recusa
+   o player (erro 153); nesse caso abre o vídeo em nova aba.
+   ========================================= */
+document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.guia-video') : null;
+    if (!btn) return;
+    var id = btn.getAttribute('data-youtube');
+    if (!/^https?:$/.test(location.protocol)) {
+        window.open('https://www.youtube.com/watch?v=' + id, '_blank', 'noopener');
+        return;
+    }
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0';
+    f.title = 'Vídeo do trabalho';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    btn.parentNode.replaceChild(f, btn);
+});
